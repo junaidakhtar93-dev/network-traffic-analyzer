@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+build/
+dist/
+
+# Generated report artifacts at repo root (sample_data is intentionally tracked)
+/*.pdf
+/*.csv
